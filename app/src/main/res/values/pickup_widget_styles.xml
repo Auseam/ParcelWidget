@@ -1,0 +1,25 @@
+<resources>
+    <!-- Weighted rows give framework auto-size both measured dimensions in the host. -->
+    <style name="PickupWidgetLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">8sp</item>
+        <item name="android:autoSizeStepGranularity">1px</item>
+        <item name="android:breakStrategy">simple</item>
+        <item name="android:hyphenationFrequency">none</item>
+        <item name="android:textColor">#ffffff</item>
+    </style>
+
+    <style name="PickupWidgetCode" parent="PickupWidgetLabel">
+        <item name="android:layout_weight">2</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:autoSizeMinTextSize">9sp</item>
+        <item name="android:autoSizeMaxTextSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:maxLines">3</item>
+    </style>
+</resources>

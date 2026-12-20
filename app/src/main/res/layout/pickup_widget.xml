@@ -1,0 +1,42 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/pickup_card"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/pickup_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/pickup_background_dark" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="3dp"
+        android:paddingVertical="2dp">
+
+        <TextView
+            android:id="@+id/pickup_total"
+            style="@style/PickupWidgetLabel"
+            android:layout_weight="1"
+            android:autoSizeMaxTextSize="12sp"
+            android:maxLines="3"
+            android:text="暂无待取件" />
+
+        <TextView android:id="@+id/pickup_first" style="@style/PickupWidgetCode" />
+        <TextView android:id="@+id/pickup_first_label" style="@style/PickupWidgetLabel"
+            android:layout_weight="1.1" android:autoSizeMaxTextSize="12sp"
+            android:ellipsize="end" android:maxLines="2" android:visibility="gone" />
+        <TextView android:id="@+id/pickup_second" style="@style/PickupWidgetCode" />
+        <TextView android:id="@+id/pickup_second_label" style="@style/PickupWidgetLabel"
+            android:layout_weight="1.1" android:autoSizeMaxTextSize="12sp"
+            android:ellipsize="end" android:maxLines="2" android:visibility="gone" />
+        <TextView android:id="@+id/pickup_third" style="@style/PickupWidgetCode" />
+        <TextView android:id="@+id/pickup_third_label" style="@style/PickupWidgetLabel"
+            android:layout_weight="1.1" android:autoSizeMaxTextSize="12sp"
+            android:ellipsize="end" android:maxLines="2" android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>
