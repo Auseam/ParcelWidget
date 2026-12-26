@@ -1,12 +1,49 @@
 # 取件码 · ParcelWidget
 
-从中文快递通知中整理待取件，按取件点分组显示在桌面。横向、竖向两种小组件都可用。特殊格式可以手动录入，也能选中文字制作本机模板。
+[English](README.en.md) · Android 10+ · 简体中文界面
 
-## 试用
+将中文快递通知里的取件码按取件点分组，在桌面查看待取包裹。支持手动录入和自定义模板。
 
-1. 准备 Android SDK 35 和 JDK 21，在项目根目录运行下方命令。首次构建需要联网。
-2. 安装 `app/build/outputs/apk/debug/app-debug.apk`，打开「取件码」。用虚构消息 `【示例物流】包裹已到北门驿站，取件码 A102。` 试用手动录入。
-3. 在桌面的小组件列表添加「取件码」。选择自动读取方式前，请先了解系统权限。
+**[下载 v1.0.11 APK](https://github.com/Auseam/ParcelWidget/releases/download/v1.0.11/ParcelWidget-v1.0.11.apk)** · [版本说明](https://github.com/Auseam/ParcelWidget/releases/tag/v1.0.11) · [校验文件](https://github.com/Auseam/ParcelWidget/releases/download/v1.0.11/SHA256SUMS.txt)
+
+<p>
+  <img src="docs/screenshots/pickups.png" alt="待取件列表 · 虚构消息" width="288">
+  <img src="docs/screenshots/preferences.png" alt="小组件样式与权限" width="288">
+</p>
+
+待取件列表 · 虚构消息 · 小组件样式与权限
+
+## 安装与首次使用
+
+用手机打开上方 APK 链接，下载后点开文件安装。如果 Android 提示，请仅为本次使用的下载应用授权，安装完成后可关闭该权限。确认文件名是 `ParcelWidget-v1.0.11.apk`。
+
+打开「取件码」，先手动录入虚构消息「【示例物流】包裹已到北门驿站，取件码 A102。」。长按桌面空白处添加横向或竖向小组件。
+
+<details>
+<summary>核验下载文件和签名证书</summary>
+
+本项目使用独立发布签名。若同包名的本地构建签名不同，请先保留原有数据，避免直接卸载。
+
+- APK SHA-256  `66eaa5d32d2a4a13a91ff44c47196166f2879fddc083b86711aa8c4ca3bd828f`
+- 签名证书 SHA-256  `1204bf9ecb49138b2dd7927937fb80a7e8d19df68ed1e31e7e7972f0ce78cb65`
+
+~~~powershell
+Get-FileHash -Algorithm SHA256 .\ParcelWidget-v1.0.11.apk
+~~~
+
+</details>
+
+## 日常使用
+
+在待取件列表核对地点和取件码。领取后标记为已取件。在设置中调整小组件背景和深色文字。遇到识别不准的格式，可进入「短信模板」选取示例文字。
+
+<img src="docs/screenshots/widget.png" alt="桌面上的取件码小组件，仅含模拟数据" width="270">
+
+桌面示例中还装有独立的透明日程和四日天气。
+
+## 从源码构建
+
+准备 Android SDK 35 和 JDK 21，首次构建需要联网下载依赖。
 
 ~~~sh
 ./gradlew :app:testDebugUnitTest :app:assembleDebug
